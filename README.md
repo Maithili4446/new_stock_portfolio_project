@@ -90,8 +90,8 @@ Run the commands from the project root directory.
 ### 1. Clone the repository
 
 ```bash
-git clone <git clone https://github.com/Maithili4446/new_stock_portfolio_project.git>
-cd new_stock_portfolio_project-main
+git clone https://github.com/Maithili4446/new_stock_portfolio_project.git
+cd new_stock_portfolio_project
 ```
 
 If you already have the project ZIP, extract it and open the extracted project folder in your terminal.
